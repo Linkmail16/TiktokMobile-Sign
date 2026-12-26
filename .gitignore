@@ -1,0 +1,12 @@
+# Your extracted device profile is private; never commit it.
+profile.json
+*.profile.json
+/profile*.json
+# Captured signatures / sessions
+*.har
+*.saz
+*.chlsj
+*.flow
+captures/
+__pycache__/
+*.pyc
